@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Superhelten: small Windows utilities that stay out of the way">
-</p>
-
 Each one does one job, is a single download and needs no account. All of them run on Windows 10 and 11.
 
 <table>
